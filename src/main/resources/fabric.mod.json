@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "loadout-keybind",
+	"version": "${version}",
+	"name": "Loadout Keybind",
+	"description": "Adds hotkeys for opening and using the Hypixel SkyBlock Loadouts menu.",
+	"authors": [
+		"yeong"
+	],
+	"license": "CC0-1.0",
+	"icon": "assets/loadout-keybind/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.yeong.loadoutkeybind.client.LoadoutKeybindClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "loadout-keybind.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.1.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
