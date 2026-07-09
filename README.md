@@ -1,3 +1,7 @@
+Press key R to open loadout menu, Key (1)-(=) on your keyboard represents loadout 1-12, use key Q and E to change current page.
+
+
+
 # Loadout Keybind
 
 Fabric client mod for Hypixel SkyBlock loadouts.
